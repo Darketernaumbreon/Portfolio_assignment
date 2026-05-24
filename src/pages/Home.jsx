@@ -11,7 +11,7 @@ export default function Home() {
         <div className="profile-section">
           <div className="profile-image">
             <div className="avatar">
-              <img src="/src/assets/profile.jpg" alt="Profile" className="profile-photo" />
+              <img src="C:\Users\Ayan\Desktop\FSAD\fronted\public\WhatsApp Image 2026-03-08 at 8.34.32 PM.jpeg" alt="Profile image" className="profile-photo" />
             </div>
           </div>
           <div className="bio-section">
