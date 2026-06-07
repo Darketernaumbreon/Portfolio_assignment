@@ -9,20 +9,28 @@ export default function Skills() {
 
   const skillsData = [
     {
-      category: 'Frontend',
-      skills: ['React', 'JavaScript', 'HTML5', 'CSS3', 'Tailwind CSS', 'Bootstrap']
+      category: 'Languages',
+      skills: ['Python', 'C']
     },
     {
-      category: 'Backend',
-      skills: ['Node.js', 'Express.js', 'Python', 'REST APIs', 'MongoDB', 'PostgreSQL']
+      category: 'ML / Deep Learning',
+      skills: ['PyTorch', 'TensorFlow', 'XGBoost', 'scikit-learn', 'U-Net', 'Domain Adaptation', 'Test-Time Normalization']
     },
     {
-      category: 'Tools & Technologies',
-      skills: ['Git & GitHub', 'Docker', 'AWS', 'Vite', 'webpack', 'VS Code']
+      category: 'Medical Imaging',
+      skills: ['MONAI', 'SimpleITK', 'DICOM Processing']
     },
     {
-      category: 'Soft Skills',
-      skills: ['Problem Solving', 'Team Collaboration', 'Communication', 'Project Management']
+      category: 'Backend & Web',
+      skills: ['FastAPI', 'SQLModel', 'PostgreSQL', 'REST APIs', 'Firebase']
+    },
+    {
+      category: 'Data & Visualization',
+      skills: ['Power BI', 'TensorBoard', 'MySQL']
+    },
+    {
+      category: 'Cloud & Tools',
+      skills: ['Oracle Cloud Infrastructure (OCI)', 'CUDA', 'Git', 'Jupyter', 'OpenCV']
     }
   ];
 

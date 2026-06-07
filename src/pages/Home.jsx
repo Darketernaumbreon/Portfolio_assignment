@@ -7,25 +7,23 @@ export default function Home() {
   return (
     <div className="home-container">
       <div className="home-content">
-        <h1>Welcome to My Portfolio</h1>
+        <h1>Debopriyo Purkayastha</h1>
         <div className="profile-section">
           <div className="profile-image">
             <div className="avatar">
-              <img src="C:\Users\Ayan\Desktop\FSAD\fronted\public\WhatsApp Image 2026-03-08 at 8.34.32 PM.jpeg" alt="Profile image" className="profile-photo" />
+              <img src="/WhatsApp Image 2026-03-08 at 8.34.32 PM.jpeg" alt="Debopriyo Purkayastha" className="profile-photo" />
             </div>
           </div>
           <div className="bio-section">
             <h2>About Me</h2>
             <p>
-              Hello! I'm a passionate full-stack web developer with expertise in React, Node.js, and modern web technologies. 
-              I love creating beautiful, responsive, and user-friendly applications that solve real-world problems.
+              I am a B. Tech Computer Science student (4th Semester, ASTU, DEC) seeking a research internship in medical image analysis and deep learning. My primary research interests lie in domain adaptation and test-time normalization for multi-site MRI segmentation.
             </p>
             <p>
-              With a strong foundation in both frontend and backend development, I'm committed to writing clean, maintainable code 
-              and delivering high-quality projects that exceed expectations.
+              I design and build production-ready full-stack systems featuring W3C Verifiable Credentials and real-time machine learning pipelines. Additionally, I am an Oracle Cloud Infrastructure Generative AI Certified Professional.
             </p>
             <p>
-              When I'm not coding, you can find me exploring new technologies, contributing to open-source projects, or enjoying outdoor activities.
+              I'm passionate about bridging the gap between cutting-edge deep learning research and reliable, production-ready software systems to solve critical real-world healthcare and agricultural challenges.
             </p>
           </div>
         </div>

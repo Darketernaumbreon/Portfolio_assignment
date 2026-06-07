@@ -1,3 +1,4 @@
+import { Link } from 'react-router-dom';
 import './Footer.css';
 
 export default function Footer() {
@@ -7,24 +8,26 @@ export default function Footer() {
     <footer className="footer">
       <div className="footer-container">
         <div className="footer-content">
-          <h3>My Portfolio</h3>
-          <p>Building beautiful and functional web applications</p>
+          <h3>Debopriyo Purkayastha</h3>
+          <p>CS Student & Deep Learning Researcher specializing in Medical Image Analysis</p>
         </div>
         <div className="footer-links">
           <p>Quick Links</p>
           <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#contact">Contact</a></li>
-            <li><a href="#skills">Skills</a></li>
+            <li><Link to="/">Home</Link></li>
+            <li><Link to="/projects">Projects</Link></li>
+            <li><Link to="/education">Education</Link></li>
+            <li><Link to="/skills">Skills</Link></li>
+            <li><Link to="/contact">Contact</Link></li>
           </ul>
         </div>
         <div className="footer-contact">
           <p>Get In Touch</p>
-          <p>Email: dummy@example.com</p>
+          <p>Email: <a href="mailto:debopurk0516@gmail.com">debopurk0516@gmail.com</a></p>
         </div>
       </div>
       <div className="footer-bottom">
-        <p>&copy; {currentYear} My Portfolio. All rights reserved.</p>
+        <p>&copy; {currentYear} Debopriyo Purkayastha. All rights reserved.</p>
       </div>
     </footer>
   );

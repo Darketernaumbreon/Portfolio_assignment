@@ -11,52 +11,40 @@ export default function Contact() {
           <div className="contact-card">
             <div className="contact-icon">📧</div>
             <h3>Email</h3>
-            <p className="contact-info">dummy.email@example.com</p>
+            <p className="contact-info"><a href="mailto:debopurk0516@gmail.com">debopurk0516@gmail.com</a></p>
             <p className="contact-desc">Send me an email and I'll respond as soon as possible</p>
           </div>
 
           <div className="contact-card">
             <div className="contact-icon">📱</div>
             <h3>Phone</h3>
-            <p className="contact-info">+1 (555) 123-4567</p>
-            <p className="contact-desc">Call or WhatsApp me during business hours</p>
+            <p className="contact-info"><a href="tel:+918011087770">+91 8011087770</a></p>
+            <p className="contact-desc">Call or text me for collaboration opportunities</p>
           </div>
 
           <div className="contact-card">
             <div className="contact-icon">📍</div>
             <h3>Location</h3>
-            <p className="contact-info">San Francisco, CA, USA</p>
-            <p className="contact-desc">Based in San Francisco, open to remote work</p>
+            <p className="contact-info">Silchar, Assam, India</p>
+            <p className="contact-desc">ASTU / DEC. Open to remote opportunities and relocation.</p>
           </div>
 
           <div className="contact-card">
             <div className="contact-icon">🕐</div>
             <h3>Availability</h3>
-            <p className="contact-info">Monday - Friday, 9 AM - 6 PM</p>
-            <p className="contact-desc">Pacific Standard Time (PST)</p>
+            <p className="contact-info">Open for Research Internships</p>
+            <p className="contact-desc">Mainly looking for Medical Image Analysis and Deep Learning research roles.</p>
           </div>
         </div>
 
         <div className="social-links-section">
-          <h2>Follow Me On Social Media</h2>
+          <h2>Professional Networks</h2>
           <div className="social-links">
-            <a href="https://www.facebook.com/dummy.profile" className="social-link facebook">
-              <span>f</span>
-              <span>Facebook</span>
-            </a>
-            <a href="https://www.instagram.com/dummy.profile" className="social-link instagram">
-              <span>📷</span>
-              <span>Instagram</span>
-            </a>
-            <a href="https://www.linkedin.com/in/dummy-profile" className="social-link linkedin">
+            <a href="https://linkedin.com/in/debopriyo-purkayastha-917633306" target="_blank" rel="noopener noreferrer" className="social-link linkedin">
               <span>in</span>
               <span>LinkedIn</span>
             </a>
-            <a href="https://twitter.com/dummy_profile" className="social-link twitter">
-              <span>𝕏</span>
-              <span>Twitter</span>
-            </a>
-            <a href="https://github.com/dummy-profile" className="social-link github">
+            <a href="https://github.com/Darketernaumbreon" target="_blank" rel="noopener noreferrer" className="social-link github">
               <span>⚙️</span>
               <span>GitHub</span>
             </a>
